@@ -1,0 +1,479 @@
+* { 
+
+    margin: 0; 
+
+    padding: 0; 
+
+    box-sizing: border-box; 
+
+} 
+
+ 
+
+/* BODY */ 
+
+body { 
+
+    font-family: Arial, sans-serif; 
+
+    background-color: #000; 
+
+    color: #00ff88; 
+
+} 
+
+ 
+
+/* HEADER */ 
+
+header { 
+
+    background: linear-gradient(90deg, #000, #00aa44); 
+
+    text-align: center; 
+
+    padding-bottom: 10px; 
+
+} 
+
+ 
+
+.header-top { 
+
+    padding: 20px; 
+
+} 
+
+ 
+
+.header-top h1 { 
+
+    margin-bottom: 5px; 
+
+} 
+
+ 
+
+/* NAVBAR */ 
+
+.custom-nav { 
+
+    background-color: #0a0a0a; 
+
+    border-top: 1px solid #00ff88; 
+
+    border-bottom: 1px solid #00ff88; 
+
+} 
+
+ 
+
+.nav-link { 
+
+    color: #00ff88 !important; 
+
+    font-weight: bold; 
+
+    margin: 0 10px; 
+
+} 
+
+ 
+
+.nav-link:hover { 
+
+    color: #fff !important; 
+
+} 
+
+ 
+
+/* DROPDOWN */ 
+
+.dropdown-menu { 
+
+    background-color: #0a0a0a; 
+
+    border: 1px solid #00ff88; 
+
+} 
+
+ 
+
+.dropdown-item { 
+
+    color: #00ff88; 
+
+} 
+
+ 
+
+.dropdown-item:hover { 
+
+    background-color: #001a0d; 
+
+    color: #fff; 
+
+} 
+
+ 
+
+/* BANNER */ 
+
+.banner { 
+
+    padding: 20px; 
+
+} 
+
+ 
+
+/* TITULOS */ 
+
+.titulo-secao { 
+
+    text-align: center; 
+
+    margin: 30px 0 10px; 
+
+} 
+
+ 
+
+/* PRODUTOS */ 
+
+.produtos { 
+
+    display: grid; 
+
+    grid-template-columns: repeat(3, 1fr); /* 3 colunas */ 
+
+    gap: 20px; 
+
+    padding: 20px; 
+
+    max-width: 900px; 
+
+    margin: 0 auto; 
+
+} 
+
+ 
+
+.produto { 
+
+    background-color: #111; 
+
+    border: 1px solid #00ff88; 
+
+    border-radius: 10px; 
+
+    padding: 15px; 
+
+    width: 200px; 
+
+    text-align: center; 
+
+    box-shadow: 0 0 10px rgba(0,255,100,0.2); 
+
+    transition: transform 0.3s; 
+
+} 
+
+ 
+
+.produto:hover { 
+
+    transform: scale(1.05); 
+
+} 
+
+ 
+
+.produto img { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: contain; 
+} 
+
+.produto h3 { 
+    margin: 10px 0; 
+} 
+
+.produto p { 
+    font-weight: bold; 
+} 
+/* BOTÃO */ 
+
+button { 
+    margin-top: 10px; 
+    padding: 10px; 
+    width: 100%; 
+    background-color: #00ff88; 
+    border: none; 
+    border-radius: 5px; 
+    color: #000;
+    font-weight: bold; 
+    cursor: pointer; 
+} 
+
+button:hover { 
+    background-color: #00ff88; 
+} 
+
+/* MAPA */ 
+.mapa { 
+    display: flex; 
+    justify-content: center; 
+    padding: 20px; 
+} 
+
+.mapa { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 20px; 
+
+} 
+
+.mapa iframe { 
+
+    width: 500px; 
+    height: 350px; /* deixa quadrado */ 
+    border: 2px solid #00ff88; 
+    border-radius: 10px; 
+} 
+
+/* FOOTER */ 
+
+footer { 
+    background-color: #000000; 
+    text-align: center; 
+    padding: 20px; 
+    border-top: 1px solid #00ff88; 
+} 
+
+.redes-sociais img { 
+    width: 40px; 
+    margin: 10px; 
+    transition: 0.3s; 
+} 
+
+.redes-sociais img:hover { 
+    transform: scale(1.2); 
+} 
+
+/* RESET */ 
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+
+} 
+
+/* BODY */ 
+
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #000; 
+    color: #00ff88; 
+} 
+
+/* HEADER */ 
+
+header { 
+    background: linear-gradient(90deg, #000, #00aa44); 
+    text-align: center; 
+} 
+
+.header-content { 
+    padding: 20px; 
+} 
+
+/* NAVBAR */ 
+
+.navbar { 
+    background-color: #0a0a0a; 
+    border-top: 1px solid #00ff88; 
+    border-bottom: 1px solid #00ff88; 
+} 
+
+.nav-link { 
+    color: #00ff88 !important; 
+    font-weight: bold; 
+    margin: 0 10px; 
+} 
+
+.nav-link:hover { 
+    color: #fff !important; 
+} 
+
+/* DROPDOWN */ 
+
+.dropdown-menu { 
+    background-color: #0a0a0a; 
+    border: 1px solid #00ff88; 
+} 
+
+.dropdown-item { 
+    color: #00ff88; 
+} 
+
+.dropdown-item:hover { 
+    background-color: #001a0d; 
+    color: #fff; 
+} 
+
+ 
+
+/* FORM CONTAINER */ 
+
+.container-form { 
+
+    width: 100%; 
+    max-width: 400px; 
+    margin: 60px auto; 
+    padding: 25px; 
+    background-color: #111; 
+    border-radius: 10px; 
+    border: 1px solid #00ff88; 
+    box-shadow: 0 0 15px rgba(0, 255, 100, 0.3); 
+
+} 
+
+
+/* TITULO */ 
+.container-form h2 { 
+    text-align: center; 
+    margin-bottom: 15px; 
+
+} 
+
+/* LABEL */ 
+label { 
+    margin-top: 12px; 
+    display: block; 
+} 
+/* INPUTS */ 
+
+input, select { 
+    width: 100%; 
+    padding: 10px; 
+    margin-top: 5px; 
+    border: 1px solid #00ff88; 
+    border-radius: 5px; 
+    background-color: #0f0f0f; 
+    color: #fff; 
+} 
+
+/* PLACEHOLDER */ 
+input::placeholder { 
+    color: #aaa; 
+} 
+/* FOCUS */ 
+
+input:focus, select:focus { 
+    outline: none; 
+    box-shadow: 0 0 5px #00ff88; 
+} 
+/* BOTÃO */ 
+
+button { 
+
+    margin-top: 18px; 
+    width: 100%; 
+    padding: 12px; 
+    background-color: #00ff88; 
+    border: none; 
+    border-radius: 5px; 
+    color: #000; 
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: 0.3s; 
+} 
+
+button:hover { 
+    background-color: #00cc6a; 
+    transform: scale(1.03); 
+} 
+/* RESPONSIVO */ 
+ @media (max-width: 500px) { 
+    .container-form { 
+        margin: 30px 15px; 
+    } 
+} 
+
+/* VIDEO */ 
+.video { 
+    text-align: center; 
+    padding: 30px; 
+} 
+
+.video video { 
+    width: 80%; 
+    max-width: 600px; 
+    border-radius: 10px; 
+} 
+/* AUDIO */ 
+
+.audio { 
+    text-align: center; 
+    padding: 20px; 
+} 
+.audio audio { 
+    width: 300px; 
+} 
+/* Fundo geral */
+body {
+    background-color: #000;
+    color: #00ff00;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== TABELA PRETA FORÇADA ===== */
+
+.table-custom {
+    background-color: #000 !important;
+    color: #00ff00 !important;
+    border-color: #222;
+}
+
+/* Cabeçalho */
+.table-custom thead {
+    background-color: #000 !important;
+    color:  #00aa44 !important;
+}
+
+/* Corpo da tabela */
+.table-custom tbody,
+.table-custom tr,
+.table-custom td,
+.table-custom th {
+    background-color: #000 !important;
+    color: #00ff00 !important;
+    border-color: #222 !important;
+}
+
+/* Hover nas linhas */
+.table-custom tbody tr:hover {
+    background-color: #0a0a0a !important;
+}
+
+/* ===== BOTÃO VERDE ===== */
+
+.btn-verde {
+    background-color: #00ff00;
+    color: #000;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-verde:hover {
+    background-color: #00cc00;
+    transform: scale(1.05);
+}
